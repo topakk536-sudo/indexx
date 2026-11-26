@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .stroka1{
+            color: aqua;
+        }
+        .stroka1::selection{
+            background-color: red;
+            color: black;
+        }
+        .stroka2::selection{
+            background-color: red;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="stroka1">Текст</div>
+    <div class="stroka2">Текст</div>
+    <div class="stroka3">Текст</div>
+</body>
+</html>
